@@ -84,7 +84,7 @@ export default function UserProfiles() {
       title: '对象',
       render: (_, r) => (
         <Space>
-          <UserOutlined style={{ color: '#527199' }} />
+          <UserOutlined style={{ color: '#2C5A55' }} />
           <span style={{ fontWeight: 600 }}>{r.name}</span>
           {r.title && <Tag>{r.title}</Tag>}
         </Space>

@@ -30,7 +30,7 @@ export default function Setup() {
   }
 
   return (
-    <div style={{ minHeight: '100vh', background: '#f3f6f9', padding: '48px 16px' }}>
+    <div style={{ minHeight: '100vh', background: '#FAFBFC', padding: '48px 16px' }}>
       <Card style={{ maxWidth: 680, margin: '0 auto' }} variant="borderless">
         <h2 style={{ marginTop: 0 }}>首次配置</h2>
         <Paragraph type="secondary">

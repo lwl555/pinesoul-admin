@@ -85,7 +85,7 @@ export default function Pricing() {
       style={{ height: '100%' }}
       title={
         <Space>
-          <CrownOutlined style={{ color: '#527199' }} />
+          <CrownOutlined style={{ color: '#2C5A55' }} />
           <span>{p.name}</span>
           {p.recommended && <Tag color="gold">推荐</Tag>}
         </Space>
@@ -147,7 +147,7 @@ export default function Pricing() {
           {POINT_PACKS.map((pk) => (
             <Col xs={24} sm={12} md={6} key={pk.id}>
               <Card className="plan-card" style={{ textAlign: 'center' }}>
-                <ThunderboltOutlined style={{ fontSize: 30, color: '#527199' }} />
+                <ThunderboltOutlined style={{ fontSize: 30, color: '#2C5A55' }} />
                 <div className="plan-price">¥{pk.price}</div>
                 <div style={{ color: '#4a5568', fontSize: 14, marginBottom: 16 }}>
                   {pk.points} 积分
@@ -180,7 +180,7 @@ export default function Pricing() {
           <div style={{ fontSize: 15, marginBottom: 4 }}>
             {paying?.item?.name || `${paying?.item?.points} 积分`}
           </div>
-          <div style={{ fontSize: 26, fontWeight: 700, color: '#527199', marginBottom: 14 }}>
+          <div style={{ fontSize: 26, fontWeight: 700, color: '#2C5A55', marginBottom: 14 }}>
             ¥{paying?.item?.price}
           </div>
           {orderNo ? (

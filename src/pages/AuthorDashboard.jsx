@@ -456,7 +456,7 @@ export default function AuthorDashboard() {
   }
 
   return (
-    <div style={{ minHeight: '100vh', background: '#f3f6f9' }}>
+    <div style={{ minHeight: '100vh', background: '#FAFBFC' }}>
       {/* 管理员到期提醒：剩余 7 天内或已过期时自动弹出 */}
       <RenewalNotice />
       {/* 售后 / 服务器在保：管理员常驻显示，到期变红 */}

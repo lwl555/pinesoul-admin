@@ -1,8 +1,8 @@
 :root {
-  --brand: #527199;
-  --brand-soft: #7b8db7;
-  --brand-light: #b8c4e4;
-  --sider: #001529;
+  --brand: #2C5A55;
+  --brand-soft: #4A7A73;
+  --brand-light: #C9DCD8;
+  --sider: #FFFFFF;
 }
 
 * {
@@ -20,7 +20,7 @@ body,
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei',
     'Segoe UI', sans-serif;
-  background: #f3f6f9;
+  background: #FAFBFC;
   color: #1f2733;
 }
 
@@ -33,9 +33,7 @@ body {
   justify-items: center;
   position: relative;
   overflow: hidden;
-  background:
-    linear-gradient(160deg, rgba(8, 18, 30, 0.9) 0%, rgba(10, 26, 44, 0.94) 100%),
-    url('./assets/login-cover.jpg') center / cover no-repeat;
+  background: url('./assets/login-cover.jpg') center / cover no-repeat, #ffffff;
 }
 
 @media (min-width: 960px) {
@@ -45,7 +43,7 @@ body {
     grid-template-rows: 1fr;
     align-items: stretch;
     justify-items: stretch;
-    background: #eef2f7;
+    background: #ffffff;
   }
 
   /* 左侧封面 */
@@ -53,29 +51,22 @@ body {
     content: '';
     grid-column: 1;
     grid-row: 1;
-    background:
-      linear-gradient(
-        165deg,
-        rgba(8, 18, 30, 0.66) 0%,
-        rgba(10, 26, 44, 0.1) 45%,
-        rgba(8, 18, 30, 0.88) 100%
-      ),
-      url('./assets/login-cover.jpg') center / cover no-repeat;
+    background: url('./assets/login-cover.jpg') center / cover no-repeat, #ffffff;
+    border-right: 1px solid #E8EAED;
   }
 
   /* 封面上的品牌语 */
   .login-wrap::after {
-    content: '让每一次对话，都被认真回应';
+    content: '青松分身 · 让每一次对话，都被认真回应';
     grid-column: 1;
     grid-row: 1;
     align-self: end;
     justify-self: start;
     margin: 0 0 64px 56px;
-    color: rgba(255, 255, 255, 0.92);
-    font-size: 19px;
-    font-weight: 300;
-    letter-spacing: 3px;
-    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.5);
+    color: #2C5A55;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 2px;
     pointer-events: none;
   }
 
@@ -86,7 +77,9 @@ body {
     justify-self: center;
     width: 400px;
     margin: 0;
-    box-shadow: 0 16px 48px rgba(22, 45, 80, 0.1), 0 2px 8px rgba(22, 45, 80, 0.05);
+    border: 1px solid #E8EAED;
+    border-radius: 8px;
+    box-shadow: none;
   }
 }
 
@@ -96,7 +89,7 @@ body {
     background-image:
       radial-gradient(circle at 78% 22%, rgba(82, 113, 153, 0.1), transparent 42%),
       radial-gradient(circle at 92% 78%, rgba(12, 140, 233, 0.08), transparent 38%);
-    background-color: #eef2f7;
+    background-color: #FFFFFF;
     background-repeat: no-repeat;
   }
 }
@@ -122,7 +115,7 @@ body {
   width: 42px;
   height: 42px;
   border-radius: 8px;
-  background: #527199;
+  background: #2C5A55;
   color: #fff;
   display: flex;
   align-items: center;
@@ -162,7 +155,7 @@ body {
   height: 28px;
   flex: 0 0 28px;
   border-radius: 6px;
-  background: #527199;
+  background: #2C5A55;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -175,7 +168,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
+  box-shadow: none; border-bottom: 1px solid #E8EAED;
   position: sticky;
   top: 0;
   z-index: 10;

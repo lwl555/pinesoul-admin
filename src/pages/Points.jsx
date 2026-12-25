@@ -93,7 +93,7 @@ export default function Points() {
           <Statistic
             title="当前余额"
             value={summary.balance}
-            prefix={<WalletOutlined style={{ color: '#527199' }} />}
+            prefix={<WalletOutlined style={{ color: '#2C5A55' }} />}
             suffix="积分"
           />
         </Card>

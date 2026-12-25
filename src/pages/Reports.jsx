@@ -94,7 +94,7 @@ export default function Reports() {
       <Row gutter={[18, 18]} style={{ marginBottom: 18 }}>
         <Col xs={24} md={8}>
           <Card className="stat-card">
-            <Statistic title="执行总次数" value={stats.total} prefix={<MessageOutlined style={{ color: '#527199' }} />} />
+            <Statistic title="执行总次数" value={stats.total} prefix={<MessageOutlined style={{ color: '#2C5A55' }} />} />
           </Card>
         </Col>
         <Col xs={24} md={8}>
@@ -126,7 +126,7 @@ export default function Reports() {
             <XAxis dataKey="day" fontSize={12} stroke="#8a94a6" />
             <YAxis fontSize={12} stroke="#8a94a6" allowDecimals={false} />
             <Tooltip />
-            <Bar dataKey="count" name="执行次数" fill="#527199" radius={[5, 5, 0, 0]} />
+            <Bar dataKey="count" name="执行次数" fill="#2C5A55" radius={[5, 5, 0, 0]} />
           </BarChart>
         </ResponsiveContainer>
       </Card>

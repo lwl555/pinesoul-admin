@@ -72,7 +72,7 @@ export default function Profile() {
             <Avatar
               size={82}
               icon={<UserOutlined />}
-              style={{ background: 'linear-gradient(135deg,#527199,#0c8ce9)', marginBottom: 14 }}
+              style={{ background: '#2C5A55', marginBottom: 14 }}
             />
             <div style={{ fontSize: 19, fontWeight: 650 }}>{nickname}</div>
             <div style={{ color: '#8a94a6', fontSize: 13, marginBottom: 10 }}>

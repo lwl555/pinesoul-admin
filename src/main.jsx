@@ -11,8 +11,8 @@ import './styles.css'
 
 dayjs.locale('zh-cn')
 
-// 原版品牌色：#527199 主色，#001529 深色侧栏
-const brand = '#527199'
+// 青松分身品牌色：纯白底 + 青松绿 #2C5A55
+const brand = '#2C5A55'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
@@ -28,12 +28,15 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         },
         components: {
           Layout: {
-            siderBg: '#001529',
-            triggerBg: '#002140',
+            siderBg: '#FFFFFF',
+            triggerBg: '#F4F6F7',
+            headerBg: '#FFFFFF',
           },
           Menu: {
-            darkItemBg: '#001529',
-            darkItemSelectedBg: brand,
+            itemBg: '#FFFFFF',
+            itemSelectedBg: '#EAF0EE',
+            itemSelectedColor: brand,
+            itemHoverBg: '#F4F7F6',
           },
         },
       }}

@@ -180,11 +180,11 @@ export default function AppLayout() {
         style={{ position: 'sticky', top: 0, height: '100vh', overflow: 'auto' }}
       >
         <div className="app-logo">
-          <div className="app-logo-mark">伊</div>
+          <div className="app-logo-mark">青</div>
           <span className="logo-text">青松分身</span>
         </div>
         <Menu
-          theme="dark"
+          theme="light"
           mode="inline"
           selectedKeys={[selectedKey]}
           defaultOpenKeys={['work', 'automation', 'insight', 'account']}
@@ -198,7 +198,7 @@ export default function AppLayout() {
           <Space size={14}>
             <span
               onClick={() => setCollapsed((v) => !v)}
-              style={{ cursor: 'pointer', fontSize: 18, color: '#527199' }}
+              style={{ cursor: 'pointer', fontSize: 18, color: '#2C5A55' }}
             >
               {collapsed ? <MenuUnfoldOutlined /> : <MenuFoldOutlined />}
             </span>
@@ -214,7 +214,7 @@ export default function AppLayout() {
               <Space style={{ cursor: 'pointer' }}>
                 <Avatar
                   size={32}
-                  style={{ background: 'linear-gradient(135deg,#527199,#0c8ce9)' }}
+                  style={{ background: '#2C5A55' }}
                   icon={<UserOutlined />}
                 />
               </Space>

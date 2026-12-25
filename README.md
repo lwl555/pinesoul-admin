@@ -5,7 +5,7 @@
 ## 技术栈
 
 - React 18 + Vite 6
-- Ant Design 5（主色 `#527199`，深色侧栏 `#001529`，与原版一致）
+- Ant Design 5（主色 `#2C5A55`，深色侧栏 `#FFFFFF`，与原版一致）
 - React Router 6（HashRouter，静态托管无需额外路由配置）
 - Supabase JS（认证 / 数据库 / 存储）
 
@@ -81,7 +81,7 @@ git push -u origin main
 
 ```bash
 npm run build
-npx wrangler pages deploy dist --project-name yimeng-admin
+npx wrangler pages deploy dist --project-name pinesoul-admin
 ```
 
 首次会要求登录 Cloudflare 账号授权。

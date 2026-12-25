@@ -498,7 +498,7 @@ export default function ModelServicePanel() {
             <Tag color="processing">v{config?.config_version ?? '-'}</Tag>
           </Descriptions.Item>
           <Descriptions.Item label="24 小时签发">
-            <span style={{ color: '#527199', fontWeight: 500 }}>{stats.issued_24h}</span> 次
+            <span style={{ color: '#2C5A55', fontWeight: 500 }}>{stats.issued_24h}</span> 次
           </Descriptions.Item>
           <Descriptions.Item label="视觉模型">{config?.vision_model || '-'}</Descriptions.Item>
           <Descriptions.Item label="文本模型">{config?.text_model || '-'}</Descriptions.Item>

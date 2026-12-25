@@ -138,7 +138,7 @@ export default function DeviceLogin() {
           <div className="login-brand">
             <div
               className="login-brand-mark"
-              style={{ background: 'linear-gradient(135deg, #1f2937, #527199)' }}
+              style={{ background: '#2C5A55' }}
             >
               集
             </div>
@@ -215,7 +215,7 @@ export default function DeviceLogin() {
         <div className="login-brand">
           <div
             className="login-brand-mark"
-            style={{ background: 'linear-gradient(135deg, #1f2937, #527199)' }}
+            style={{ background: '#2C5A55' }}
           >
             集
           </div>

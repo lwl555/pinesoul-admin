@@ -4,11 +4,11 @@
  * 配置 Supabase 后自动切换到真实后端，本文件不再启用。
  */
 
-const DATA_PREFIX = 'yimeng_demo_data_'
-const SESSION_KEY = 'yimeng_demo_session'
+const DATA_PREFIX = 'pinesoul_demo_data_'
+const SESSION_KEY = 'pinesoul_demo_session'
 
 // 默认门禁账号。
-// P2-11：原来内置 admin@yimeng.local / 123456，一旦有人在生产环境误开演示模式，
+// P2-11：原来内置 author@pinesoul.com / 123456，一旦有人在生产环境误开演示模式，
 // 就是个公开的弱口令后门。现在默认留空，必须由使用方显式填一个强口令才能登录。
 export const DEMO_ACCOUNT = {
   email: '',

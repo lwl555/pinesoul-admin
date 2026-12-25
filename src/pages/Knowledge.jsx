@@ -114,7 +114,7 @@ export default function Knowledge() {
               ]}
             >
               <List.Item.Meta
-                avatar={<FileTextOutlined style={{ fontSize: 22, color: '#527199' }} />}
+                avatar={<FileTextOutlined style={{ fontSize: 22, color: '#2C5A55' }} />}
                 title={f.name}
                 description={
                   <Space size={10}>
