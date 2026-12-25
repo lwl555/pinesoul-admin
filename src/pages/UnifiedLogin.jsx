@@ -95,7 +95,7 @@ export default function UnifiedLogin({ session }) {
             className="login-brand-mark"
             style={{ background: '#2C5A55' }}
           >
-            集
+            青
           </div>
           <div>
             <div className="login-brand-title">青松分身</div>

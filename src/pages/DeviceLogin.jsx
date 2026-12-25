@@ -140,7 +140,7 @@ export default function DeviceLogin() {
               className="login-brand-mark"
               style={{ background: '#2C5A55' }}
             >
-              集
+              青
             </div>
             <div>
               <div className="login-brand-title">这个浏览器已登录</div>
@@ -217,7 +217,7 @@ export default function DeviceLogin() {
             className="login-brand-mark"
             style={{ background: '#2C5A55' }}
           >
-            集
+            青
           </div>
           <div>
             <div className="login-brand-title">登录青松分身</div>

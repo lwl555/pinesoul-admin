@@ -125,7 +125,7 @@ export default function CustomerLogin({ session }) {
     <div className="login-wrap">
       <Card className="login-card" variant="borderless">
         <div className="login-brand">
-          <div className="login-brand-mark">集</div>
+          <div className="login-brand-mark">青</div>
           <div>
             <div className="login-brand-title">青松分身</div>
             <div className="login-brand-sub">AI 视觉驱动 · 自动回复管理后台</div>
